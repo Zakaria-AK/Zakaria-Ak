@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I'm Zakaria 👋<br>🎯 I'm a Data Scientist / AI Engineer.<br>I design and ship production-grade AI systems for enterprise clients.
+Hi, I'm Zakaria 👋<br>🎯 I'm a Senior AI Engineer.<br>I design and ship production-grade AI systems for enterprise clients.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Zakaria Akerdad) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:zakariaa.akerdad@gmail.com) 
